@@ -1,2 +1,3 @@
 text for first commit
 text for second commit
+text for third commit
