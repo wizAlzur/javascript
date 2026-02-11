@@ -11,7 +11,7 @@
 1. [Themes](#themes)
 
 ##Part to change
-text for first commit
+text for second commit
 
 ## Naming
 
