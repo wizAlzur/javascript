@@ -10,6 +10,9 @@
 1. [Inline](#inline)
 1. [Themes](#themes)
 
+##Part to change
+text for first commit
+
 ## Naming
 
   - Use camelCase for object keys (i.e. "selectors").
